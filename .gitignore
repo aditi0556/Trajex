@@ -1,0 +1,29 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Downloaded datasets
+data/
+*.parquet
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build and packaging files
+build/
+dist/
+*.egg-info/
+
+# IDE settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# OS-generated files
+.DS_Store
+Thumbs.db
