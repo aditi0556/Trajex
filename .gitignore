@@ -1,0 +1,16 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# secrets
+.env
+
+# generated output
+*.jsonl
+
+# local scratch files
+my_samples/
+try_loader.py
+try_samples.py
